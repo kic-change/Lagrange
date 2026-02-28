@@ -19,7 +19,7 @@ internal abstract class Program
             "0" or "false" or "no" => false,
             _ => null
         };
-        Lagrange.OneBot.Utility.FeatureFlags.DisableRealm = envDisableRealm ?? true; // 改为默认禁用
+        Lagrange.OneBot.Utility.FeatureFlags.DisableRealm = envDisableRealm ?? false;
 
         string? version = Assembly
             .GetAssembly(typeof(Program))

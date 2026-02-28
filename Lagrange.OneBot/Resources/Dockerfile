@@ -20,7 +20,7 @@ COPY Lagrange.OneBot/Resources/docker-entrypoint.sh /app/bin/docker-entrypoint.s
 # ONEBOT_DISABLE_REALM: Set to "true" or "1" to disable Realm database (no-database mode)
 # LAGRANGE_WORKDIR: Custom working directory (optional, uses current dir if not set)
 ENV RUNNING_IN_DOCKER=true \
-    ONEBOT_DISABLE_REALM=true
+    ONEBOT_DISABLE_REALM=false
 
 RUN chmod +x /app/bin/docker-entrypoint.sh
 
